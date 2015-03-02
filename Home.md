@@ -11,3 +11,4 @@
 ### Sonstiges
 * [Nützliche Legacy Account-Daten](https://github.com/fgreinus/vain/wiki/N%C3%BCtzliche-Legacy-Account-Daten)
 * [Alte Design-Mocks](https://github.com/fgreinus/vain/wiki/Alte-Mocks)
+* [Usermanagement-Plugin](https://github.com/fgreinus/vain/wiki/Usermanagement-Plugin)
