@@ -73,7 +73,7 @@ For more Information about arisan commands for modules visit the [Module Artisan
 ### Migration
 
 Create new migration for the specified module.
-* `php artisan module:migration MODULE MIGRATION`
+* `php artisan module:migration MIGRATION MODULE`
 
 Rollback, Reset and Refresh The Modules Migrations.
 * `php artisan module:migrate-rollback`
