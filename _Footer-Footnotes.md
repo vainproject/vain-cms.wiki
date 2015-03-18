@@ -1,1 +1,0 @@
-[Source](https://github.com/fgreinus/vain/tree/master) - [Pull Requests](https://github.com/fgreinus/vain/pulls) - [Issues](https://github.com/fgreinus/vain/issues)
