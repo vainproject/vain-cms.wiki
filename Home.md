@@ -7,6 +7,15 @@ Eigentliche Projektdokumentation (auf Englisch).
 * [Setup the Development Environment](setup-the-development-environment)
 * [Virtual Machine Setup and Maintenance](virtual-machine-setup-and-maintenance)
 
+### Contributing
+* [Deep Dive Development](deep-dive-development) **TODO**
+
+### Assets
+* [How to Elixir](how-to-elixir) **TODO**
+
+### Testing
+* [Testing Techniques](testing-techniques) **TODO**
+
 ***
 
 ### Anforderungen & Konzepte
