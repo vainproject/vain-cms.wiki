@@ -1,5 +1,7 @@
 # Setup the Development Environment
 
+*Already got the Virtual Machine up and running? Start at [Where to go from here?](#where-to-go-from-here)*
+
 ## Table of Contents
 
 1. [Required Software](#required-software)
