@@ -45,7 +45,7 @@ Install all PHP backend dependencies with the command `composer install` or `com
 
 *Examples: `laravel`, `phpSpec`, `entrust`*
 
-Please don't `.gitignore` the `composer.lock` file. Commit it to the repository. It is necessary to install correct dependency versions in production.
+Please don't `.gitignore` the `composer.lock` file. Commit it to the repository. It is necessary to install correct dependency versions in production. ([Source](https://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file))
 
 For more Information about Composer visit the [Composer Documentation](https://getcomposer.org/doc/).
 
