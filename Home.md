@@ -5,7 +5,7 @@ Eigentliche Projektdokumentation (auf Englisch).
 
 ### Getting Started
 * [Setup the Development Environment](setup-the-development-environment)
-* [Virtual Machine Setup and Maintenance](virtual-machine-setup-and-maintenance)
+* [Project Setup and Maintenance](project-setup-and-maintenance)
 
 ### Contributing
 * [Deep Dive Development](deep-dive-development) **TODO**
