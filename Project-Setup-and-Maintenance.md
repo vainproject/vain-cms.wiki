@@ -1,6 +1,6 @@
 # Project Setup and Maintenance
 
-*You already have the Vain ready for development? Start contributing! Get a feeling for the platform by reading the [Deep Dive Development](deep-dive-development) guide.*
+*You already have Vain ready for development? Start contributing! Get a feeling for the platform by reading the [Deep Dive Development](deep-dive-development) guide.*
 
 ## Table of Contents
 
