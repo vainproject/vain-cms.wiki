@@ -1,8 +1,5 @@
 # Übersicht
 
-## Dokumentation (Englisch)
-Eigentliche Projektdokumentation (auf Englisch).
-
 ### Getting Started
 * [Setup the Development Environment](setup-the-development-environment)
 * [Project Setup and Maintenance](project-setup-and-maintenance)
