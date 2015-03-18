@@ -5,15 +5,16 @@
 ## Table of Contents
 
 1. [Introduction](#introduction)
-2. [Dependencies](#dependencies)
+2. [Environment](#environment)
+3. [Dependencies](#dependencies)
     - [Backend](#backend)
     - [Frontend](#frontend)
-3. [Database](#dependencies)
+4. [Database](#dependencies)
     - [Migration](#migration)
     - [Seeding](#seeding)
-4. [Asset Management](#asset-management)
-5. [Testing](#testing)
-6. [You did it!](#you-did-it)
+5. [Asset Management](#asset-management)
+6. [Testing](#testing)
+7. [You did it!](#you-did-it)
     - [Where to go from here?](#where-to-go-from-here)
 
 ## Introduction
@@ -21,6 +22,12 @@
 These steps are generally required multiple times. You will need to follow them in sequential order if you boot your Homestead VM for the first time. Later on you may need some of them for maintaining the development environment and to complement your development work.
 
 **NOTE:** All of the following steps are performed through an SSH connection to your Homestead VM. To open a SSH connection fire up your terminal and type `homestead ssh`.
+
+## Environment
+
+You have to supply some environment specific variables to run the application. Having its roots in the ruby community the DotEnv concept is used. For your local development environment just copy the `.env.example` stub file to `.env` (don't commit that to any repository!). Check the key-value pairs and verify that everything is correct.
+
+For more information about DotEnv visit the [Laravel Documentation](http://laravel.com/docs/5.0/configuration#environment-configuration).
 
 ## Dependencies
 
