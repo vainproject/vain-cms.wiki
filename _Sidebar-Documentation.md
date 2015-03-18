@@ -6,7 +6,7 @@
 * [Deep Dive Development](deep-dive-development) **TODO**
 
 ### Assets
-* [How to Elixir](how-to-elixir) **TODO**
+* [How to Elixir](how-to-elixir)
 
 ### Testing
 * [Testing Techniques](testing-techniques) **TODO**
