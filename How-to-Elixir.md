@@ -46,6 +46,6 @@ elixir(function(mix) {
 
 This will append a unique hash to the filename, allowing for cache-busting. For example, the generated file name will look something like: `all-16d570a7.css`.
 
-Within your views, you may use the elixir() function to load the appropriately hashed asset. Behind the scenes, the elixir() function will determine the name of the hashed file that should be included.
+Within your views, you may use the `elixir()` function to load the appropriately hashed asset. Behind the scenes, the `elixir()` function will determine the name of the hashed file that should be included.
 
-Here's an example: `<link rel="stylesheet" href="{{ elixir("css/all.css") }}">`
+Example: `<link rel="stylesheet" href="{{ elixir("css/all.css") }}">`
