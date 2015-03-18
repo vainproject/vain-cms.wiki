@@ -1,6 +1,6 @@
 # Project Setup and Maintenance
 
-*You already have the Vain ready for development? TODO WHERE TO GO FROM HERE*
+*You already have the Vain ready for development? Start contributing! Get a feeling for the platform by reading the [Deep Dive Development](deep-dive-development) guide.*
 
 ## Table of Contents
 
@@ -78,7 +78,4 @@ Very well, you are ready for development. If you need assistance for some mainte
 
 ### Where to go from here?
 
-**TODO**
-
-* How to start on a new module?
-* How to deep dive development?
+Start contributing! Get a feeling for the platform by reading the [Deep Dive Development](deep-dive-development) guide.
