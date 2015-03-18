@@ -64,9 +64,46 @@ For more Information about Bower visit the [Bower Documentation](http://bower.io
 
 ## Database
 
+Since we use a module architecture in Vain there are some differences to how you normally would migrate and seed a database in Laravel.
+
+**NOTE:** The default artisan database commands will also work but they do not affect the modules.
+
+For more Information about arisan commands for modules visit the [Module Artisan Commands](https://github.com/pingpong-labs/modules/wiki/Artisan-Commands) page.
+
 ### Migration
 
+Create new migration for the specified module.
+* `php artisan module:migration MODULE MIGRATION`
+* `php artisan module:migration MODULE MIGRATION --fields="username:string, password:string"`
+* `php artisan module:migration MODULE MIGRATION --fields="email:string:unique"`
+* `php artisan module:migration MODULE MIGRATION --fields="email:string:unique"`
+
+Rollback, Reset and Refresh The Modules Migrations.
+* `php artisan module:migrate-rollback`
+* `php artisan module:migrate-reset`
+* `php artisan module:migrate-refresh`
+
+Rollback, Reset and Refresh The Migrations for the specified module.
+* `php artisan module:migrate-rollback MODULE`
+* `php artisan module:migrate-reset MODULE`
+* `php artisan module:migrate-refresh MODULE`
+
+Migrate from the specified module.
+* `php artisan module:migrate MODULE`
+
+Migrate from all modules.
+* `php artisan module:migrate`
+
 ### Seeding
+
+Create new seed for the specified module.
+* `php artisan module:seed-make SEED MODULE`
+
+Seed from the specified module.
+* `php artisan module:seed MODULE`
+
+Seed from all modules.
+* `php artisan module:seed`
 
 ## Asset Management
 
