@@ -36,7 +36,7 @@ Fonts ([Bootstrap](http://getbootstrap.com)) and some javascript plugins ([Admin
 
 ### Versioning
 
-Elixir automatically versions all assets. You generally don't have to mess with that since it is already handled. So this is just for reference.
+Elixir is able to version assets. You generally don't have to mess with that since it is already handled. So this is just for reference.
 
 ```javascript
 elixir(function(mix) {
