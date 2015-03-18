@@ -1,5 +1,14 @@
 # Übersicht
 
+## Dokumentation (Englisch)
+Eigentliche Projektdokumentation (auf Englisch).
+
+### Getting Started
+* [Setup the Development Environment](setup-the-development-environment)
+* [Virtual Machine Setup and Maintenance](virtual-machine-setup-and-maintenance)
+
+***
+
 ### Anforderungen & Konzepte
 * [Fremdservertransfer](https://github.com/fgreinus/vain/wiki/Fremdservertransfer)
 * [Support-Modul](https://github.com/fgreinus/vain/wiki/Support-Modul)
