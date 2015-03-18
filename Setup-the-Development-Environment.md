@@ -1,6 +1,6 @@
 # Setup the Development Environment
 
-*Already got the Virtual Machine up and running? Start at [Where to go from here?](#where-to-go-from-here)*
+*Already got the Virtual Machine up and running? Follow the [Virtual Machine Setup and Maintenance](virtual-machine-setup-and-maintenance) guide for required first-start instructions and maintenance operations.*
 
 ## Table of Contents
 
