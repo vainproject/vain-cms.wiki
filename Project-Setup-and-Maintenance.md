@@ -1,4 +1,4 @@
-# Virtual Machine Setup and Maintenance
+# Project Setup and Maintenance
 
 *You already have the Vain ready for development? TODO WHERE TO GO FROM HERE*
 
