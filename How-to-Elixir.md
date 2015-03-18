@@ -10,6 +10,8 @@ Building the Frontend is super easy. Elixir is built on top of gulp. Everything 
 2. Navigate to the project root
 3. Run `gulp`
 
+If you are actively developing the frontend you may choose `gulp watch` as it automatically triggers recompiles if you change an asset file.
+
 You are ready to go!
 
 ## Asset Structure
@@ -47,4 +49,3 @@ This will append a unique hash to the filename, allowing for cache-busting. For 
 Within your views, you may use the elixir() function to load the appropriately hashed asset. Behind the scenes, the elixir() function will determine the name of the hashed file that should be included.
 
 Here's an example: `<link rel="stylesheet" href="{{ elixir("css/all.css") }}">`
-
