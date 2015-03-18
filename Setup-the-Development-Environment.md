@@ -75,4 +75,4 @@ We are finally able to boot our VM using the `vagrant` like keywords `up`, `resu
 
 ### Where to go from here?
 
-Follow the [](virtual-machine-setup-and-maintenance) for required first-start instructions and maintenance operations.
+Follow the [Virtual Machine Setup and Maintenance](virtual-machine-setup-and-maintenance) for required first-start instructions and maintenance operations.
