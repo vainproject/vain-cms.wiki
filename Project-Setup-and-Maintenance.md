@@ -70,7 +70,11 @@ For more Information about Bower visit the [Bower Documentation](http://bower.io
 
 ## Asset Management
 
+To get an in-depth guide how to handle assets read the [How to Elixir](how-to-elixir) guide.
+
 ## Testing
+
+To get more information about testing read the [Testing Techniques](testing-techniques) guide.
 
 ## You did it!
 
