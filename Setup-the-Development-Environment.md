@@ -8,6 +8,7 @@
     - [Configuring Homestead](#configuring-homestead)
     - [Edit your machine's hosts file](#edit-your-machines-hosts-file)
 3. [Boot it up](#boot-it-up)
+    - [Where to go from here?](#where-to-go-from-here)
 
 ## Required Software
 
@@ -72,4 +73,6 @@ We are finally able to boot our VM using the `vagrant` like keywords `up`, `resu
 
 **So boot it up from anywhere with** `homestead up`.
 
+### Where to go from here?
 
+Follow the []() for required first-start instructions and maintenance operations.
