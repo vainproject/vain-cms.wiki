@@ -111,6 +111,8 @@ Seed from all modules.
 
 ## Asset Management
 
+Building the Frontend is super easy. Since Elixir is built on top of gulp, you only have to run `gulp`. If you are actively developing the frontend you may choose `gulp watch` as it automatically triggers recompiles if you change an asset file.
+
 To get an in-depth guide how to handle assets read the [How to Elixir](how-to-elixir) guide.
 
 ## Testing
