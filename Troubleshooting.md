@@ -6,6 +6,7 @@ Here are some FAQ and most common pitfalls, may encounter while contributing.
 
 * [Common Problems](#common-problems)
     * [Homestead](#homestead)
+    * [Artisan](#artisan)
     * [Composer](#composer)
     * [NPM](#npm)
     * [Bower](#bower)
@@ -15,6 +16,15 @@ Here are some FAQ and most common pitfalls, may encounter while contributing.
 ### Homestead
 
 To ensure everything runs properly please verify that you installed the newest version Homestead as described in the [Laravel Documentation](http://laravel.com/docs/5.0/homestead). Also make sure that Vagrant uses the newest Homestead.box!
+
+### Artisan
+
+**...Module command `module:migrate-rollback`...**
+
+If you want to rollback a migration, you have to specify the module explicitly, otherwise the autoloader wont work and you will end up with an `Class 'xyz' not found` error.
+
+See [GitHub Issue](https://github.com/pingpong-labs/modules/issues/83).
+
 
 ### Composer
 
