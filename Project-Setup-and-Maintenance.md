@@ -63,7 +63,7 @@ For more Information about NPM visit the [NPM Documentation](https://docs.npmjs.
 
 **Bower**
 
-..is used to install all frontend frameworks upon which the UI and UIX is built. You can think of them as **runtime dependencies**. Install those using the `bower install` command. It reads its dependencies out of the `bower.json` file.
+..is used to install all frontend frameworks upon which the UI and UIX is built. You can think of them as **runtime dependencies**. Install those - like you would do with composer - using the `bower install` or `bower update` command respectively. It reads its dependencies out of the `bower.json` file.
 
 *Examples: `bootstrap`, `AdminLTE`*
 
