@@ -92,6 +92,8 @@ Rollback, Reset and Refresh The Migrations for the specified module.
 * `php artisan module:migrate-reset MODULE`
 * `php artisan module:migrate-refresh MODULE`
 
+**NOTE:** See [this pitfall](troubleshooting#artisan) with `module:migrate-rollback`.
+
 Migrate from the specified module.
 * `php artisan module:migrate MODULE`
 
