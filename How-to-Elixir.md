@@ -2,6 +2,15 @@
 
 For an in-depth guide about Elixir itself please visit the [Laravel Documentation](http://laravel.com/docs/5.0/elixir).
 
+## Table of Contents
+
+1. [Build the Frontend](#build-the-frontend)
+2. [Asset Structure](#asset-structure)
+    - [Basics](#basics)
+    - [Concat](#concat)
+    - [Fonts and other stuff](#fonts-and-other-stuff)
+    - [Versioning](#versioning)
+
 ## Build the Frontend
 
 Building the Frontend is super easy. Elixir is built on top of gulp. Everything you have to do is:
