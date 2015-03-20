@@ -61,13 +61,21 @@ As an reference from the Laravel Homestead guide, the following ports are forwar
 > * SSH: 2222 -> Forwards To 22
 > * HTTP: 8000 -> Forwards To 80
 > * MySQL: 33060 -> Forwards To 3306
-> * Postgres: 54320 -> Forwards To 5432
 
 ### Edit your machine's hosts file
 
 In order to access your application properly through `vain.app` in your browser, I highly encourage you to add the following line to your `/etc/hosts`file replacing `x.x.x.x` IP with the one from `Homestead.yaml`:
 
 `x.x.x.x vain.app`
+
+**A word on social network login**
+
+If you want to test or develop socialite (G+, Twitter, Facebook), you have to:
+
+1. Insert `x.x.x.x local.vain.de` to your `/etc/hosts` file, too
+2. Tell nginx that it has to serve that domain. Therefore, open an SSH Connection with `homestead ssh` and `sudo vim /etc/nginx/sites-available/vain.app`. 
+3. Find the line `server_name vain.app;` and change it to `server_name vain.app local.vain.de;`. 
+4. Restart nginx with `sudo service restart nginx`.
 
 ## Boot it up
 
