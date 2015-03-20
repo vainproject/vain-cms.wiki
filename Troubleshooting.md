@@ -19,6 +19,10 @@ To ensure everything runs properly please verify that you installed the newest v
 
 ### Artisan
 
+**...Module default not found...**
+
+As you do with databases in SQL connections, you can state a *default module* for the current session. All commands (which support or even need it) run against the specified module implicitly. To specify the default module type `php artisan module:use MODULE`.
+
 **...Module command `module:migrate-rollback`...**
 
 If you want to rollback a migration, you have to specify the module explicitly, otherwise the autoloader wont work and you will end up with an `Class 'xyz' not found` error.
