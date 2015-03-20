@@ -4,7 +4,7 @@
 
 1. [Bug Reports](#bug-reports)
 2. [Design Goals](#design-goals)
-3. [Coding Style](coding-style)
+3. [Coding Style](#coding-style)
 
 ## Bug Reports
 
