@@ -49,4 +49,4 @@ See [GitHub Issue](https://github.com/pingpong-labs/modules/issues/83).
 
 ### Bower
 
-There is no pitfall known yet.
+* Never run Bower as sudo!
