@@ -64,7 +64,11 @@ It would be pretty straightforward if the action is named after the conventions 
 
 ## Language resources
 
-I have no idea myself... Comming soon I guess. :laughing:
+For languages it is not possible to figure out a general pattern but here are some expectations which your language keys should meet:
+
+* grouping keys as much as possible (reduces the variety of new keys)
+* name the path to the lang file somewhat like the resource
+* make it easy to follow and understand the meaning
 
 ## Service Container
 
