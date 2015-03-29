@@ -5,6 +5,7 @@
 * [Project Setup and Maintenance](project-setup-and-maintenance)
 
 ### Contributing
+* [Naming Conventions](naming-conventions)
 * [Deep Dive Development](deep-dive-development)
 
 ### Assets
