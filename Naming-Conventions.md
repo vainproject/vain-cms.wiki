@@ -57,7 +57,7 @@ Permissions should be named in the following scheme: **`module.resource.action`*
 * **resource**: the resource which is addressed with this permission
 * **action**: basic rest operation which shall be executed on the given resource
 
-It would be pretty straightforward if the action is named after the conventions from `Route::resource()` (i.e. `index`, `show`, `update`, `store`, `destroy`). Also you are not forced to create a permission for each CRUD operation. It depends on you. In most cases (`index`), `show` and `edit` permissions are perfectly fine.
+It would be pretty straightforward if the action is named after the conventions from `Route::resource()` (i.e. `show`, `create`, `edit`, `destroy`).
 
 **NOTE:** Same as for routes we can say: 
 > Though some modules have only one resources the routes are redundant in some cases. (i.e.  `user.users.update`) but if the same structure is used throughout the whole project it is much simpler to write routes out of a habit.
