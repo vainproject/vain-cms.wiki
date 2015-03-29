@@ -5,6 +5,7 @@
 1. [Bug Reports](#bug-reports)
 2. [Design Goals](#design-goals)
 3. [Coding Style](#coding-style)
+4. [Relevant Documents](#relevant-documents)
 
 ## Bug Reports
 
@@ -37,3 +38,10 @@ Vain follows the PSR-4 and PSR-1 coding standards. In addition to these standard
 * The class namespace declaration should be on the same line as `<?php`.
 * Functions and control structures must use Allman style braces.
 * Indent with 4 spaces and align with spaces.
+
+## Relevant Documents
+
+Some useful information to start development:
+
+* [Naming Conventions](naming-conventions)
+* [Handling Menus](handling-menus)
