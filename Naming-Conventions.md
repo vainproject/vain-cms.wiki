@@ -8,6 +8,7 @@ This should be treated as a proposal on our naming conventions for certain resou
 2. [Routes](#routes)
 3. [Permissions](#permissions)
 4. [Language resources](#language-resources)
+5. [Service Container](#service-container)
 
 ## General
 
@@ -64,3 +65,15 @@ It would be pretty straightforward if the action is named after the conventions 
 ## Language resources
 
 I have no idea myself... Comming soon I guess. :laughing:
+
+## Service Container
+
+Service Container accessors should be named in the following scheme: **`service.other.relevant.keys`** with the following meaning:
+
+* **service**: the service which you are trying to access
+* **other.relevant.keys**: not necessary sometimes but should be named after the service to make it feel `grouped up` a little, see examples
+
+### Examples
+
+* `menu.frontend` (we want to access the menu handler for the frontend menu)
+* `menu.backend` (we want to access the menu handler for the backend menu)
