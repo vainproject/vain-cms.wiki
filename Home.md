@@ -7,6 +7,7 @@
 ### Contributing
 * [Naming Conventions](naming-conventions)
 * [Deep Dive Development](deep-dive-development)
+* [Handling Menus](handling-menus)
 
 ### Assets
 * [How to Elixir](how-to-elixir)
