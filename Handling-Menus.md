@@ -22,7 +22,7 @@ The main integration part is done via `"dowilcox/knp-menu-laravel"` providing a 
             $handler = app('menu.frontend');
             $view->with('menu', $handler);
 
-            Event::fire(new MenuHandlerWasCreated($handler, $view));
+            Event::fire(new FrontendMenuCreated($handler, $view));
         });
 ```
 
@@ -36,7 +36,7 @@ The main integration part is done via `"dowilcox/knp-menu-laravel"` providing a 
             $handler = app('menu.backend');
             $view->with('menu', $handler);
 
-            Event::fire(new MenuHandlerWasCreated($handler, $view));
+            Event::fire(new BackendMenuCreated($handler, $view));
         });
 ```
 
@@ -53,31 +53,9 @@ You will also see that there is an event which is fired once a menu handler is c
 
 ## Providing Menu Items
 
-Providing your own menu items is as simple as listen to the `Vain\Events\MenuHandlerWasCreated` event with an event handler, for more information see [Laravel Documentation](http://laravel.com/docs/5.0/events#basic-usage). 
+Providing your own menu items is as simple as listen to the `Vain\Events\FrontendMenuCreated` or  `Vain\Events\BackendMenuCreated` event with an event handler, for more information see [Laravel Documentation](http://laravel.com/docs/5.0/events#basic-usage). How you handle them is totally up to you.
 
-You can extend your Event Handler with the basic `MenuComposer` helper like so:
-
-```php
-        use Vain\Handlers\Events\MenuComposer as EventHandler;
-
-        class YourMenuComposer extends EventHandler {
-```
-
-Doing so, the helper will give you access to the view using `$this->view` and to the menu handler using `$this->handler`. You also will need to implement two methods:
-
-```php
-    /**
-     * @return void
-     */
-    abstract protected function composeBackendMenu();
-
-    /**
-     * @return void
-     */
-    abstract protected function composeFrontendMenu();
-```
-
-According to those two methods you can provide your menu items. See [KnpMenu Docu - Basic Menus](https://github.com/KnpLabs/KnpMenu/blob/master/doc/01-Basic-Menus.markdown) for further explanation.
+According to those two events you can provide your menu items. See [KnpMenu Docu - Basic Menus](https://github.com/KnpLabs/KnpMenu/blob/master/doc/01-Basic-Menus.markdown) for further explanation.
 
 **Example**
 
@@ -85,22 +63,22 @@ According to those two methods you can provide your menu items. See [KnpMenu Doc
 /**
      * @return void
      */
-    protected function composeBackendMenu()
+    protected function handle(BackendMenuCreated $event)
     {
-        $this->handler->addChild('user.admin')
+        $event->handler->addChild('user.admin')
             ->setUri('#')
             ->setLabel('user::user.title.index')
             ->setExtra('icon', 'users'); // font awesome icons
 
-        $this->handler['user.admin']->addChild('user::user.title.index')
+        $event->handler['user.admin']->addChild('user::user.title.index')
             ->setUri(route('user.admin.users.index'))
             ->setExtra('icon', 'circle-o'); // only supported with AdminLTE presenter
 
-        $this->handler['user.admin']->addChild('user::role.title.index')
+        $event->handler['user.admin']->addChild('user::role.title.index')
             ->setUri(route('user.admin.roles.index'))
             ->setExtra('icon', 'circle-o');
 
-        $this->handler['user.admin']->addChild('user::permission.title.index')
+        $event->handler['user.admin']->addChild('user::permission.title.index')
             ->setUri(route('user.admin.permissions.index'))
             ->setExtra('icon', 'circle-o');
     }
