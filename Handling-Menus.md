@@ -60,7 +60,7 @@ According to those two events you can provide your menu items. See [KnpMenu Docu
 **Example**
 
 ```php
-/**
+    /**
      * @return void
      */
     protected function handle(BackendMenuCreated $event)
