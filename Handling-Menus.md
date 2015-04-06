@@ -94,9 +94,9 @@ Most of your menu items will gain their active states automatically. The given `
 ### Additional route names
 
 ```php
-        $event->handler['...']->addChild('...')
-            ->setExtra('routes', ['route.name.one', 'route.name.two'])
-            ...
+$event->handler['...']->addChild('...')
+    ->setExtra('routes', ['route.name.one', 'route.name.two'])
+    ...
 ```
 
 ### Regex pattern
@@ -104,9 +104,9 @@ Most of your menu items will gain their active states automatically. The given `
 The used regex pattern will be matched against the current applications route name.
 
 ```php
-        $event->handler['...']->addChild('...')
-            ->setExtra('patterns', ['/route\.name\.(.+)/', '/route\.other\.(.+)/'])
-            ...
+$event->handler['...']->addChild('...')
+    ->setExtra('patterns', ['/route\.name\.(.+)/', '/route\.other\.(.+)/'])
+    ...
 ```
 
 **All routes which match one of those will trigger the targeted item as active.**
