@@ -4,8 +4,9 @@
 
 1. [Integration](#integration)
 2. [Providing Menu Items](#providing-menu-items)
-3. [Presenters](#presenters)
-3. [Relevant Links](#relevant-links)
+3. [Active States](#active-states)
+4. [Presenters](#presenters)
+5. [Relevant Links](#relevant-links)
 
 ## Integration
 
@@ -85,6 +86,28 @@ According to those two events you can provide your menu items. See [KnpMenu Docu
 ```
 
 **NOTE:** Labels are automatically translated using laravel's `trans()` method. If you do not need this just use `->setExtra('raw', true)` on the menu item of your choice.
+
+## Active States
+
+Most of your menu items will gain their active states automatically. The given `MenuItem::getUri()` is matched against the current application's url. If you encounter a situation where this behavior is not enough you can do one of the following.
+
+### Specify additional route names
+
+```php
+        $event->handler['...']->addChild('...')
+            ->setExtra('routes', ['route.name.one', 'route.name.two'])
+            ...
+```
+
+### Specify a route name regex pattern
+
+```php
+        $event->handler['...']->addChild('...')
+            ->setExtra('patterns', ['/route\.name\.(.+)/', '/route\.other\.(.+)/'])
+            ...
+```
+
+**All routes which match one of those will trigger the targeted item as active.**
 
 ## Presenters
 
