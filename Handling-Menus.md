@@ -91,7 +91,7 @@ According to those two events you can provide your menu items. See [KnpMenu Docu
 
 Most of your menu items will gain their active states automatically. The given `MenuItem::getUri()` is matched against the current application's url. If you encounter a situation where this behavior is not enough you can do one of the following.
 
-### Specify additional route names
+### Additional route names
 
 ```php
         $event->handler['...']->addChild('...')
@@ -99,7 +99,9 @@ Most of your menu items will gain their active states automatically. The given `
             ...
 ```
 
-### Specify a route name regex pattern
+### Regex pattern
+
+The used regex pattern will be matched against the current applications route name.
 
 ```php
         $event->handler['...']->addChild('...')
