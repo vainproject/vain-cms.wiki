@@ -8,6 +8,7 @@
 * [Naming Conventions](naming-conventions)
 * [Deep Dive Development](deep-dive-development)
 * [Handling Menus](handling-menus)
+* [Working with roles and permissions](working-with-roles-and-permissions)
 
 ### Assets
 * [How to Elixir](how-to-elixir)
