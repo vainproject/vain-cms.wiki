@@ -5,7 +5,8 @@
 1. [Integration](#integration)
 2. [Providing own permissions](#providing-own-permissions)
 3. [Use permissions](#use-permissions)
-3. [Relevant links](#relevant-links)
+4. [Check for access](#check-for-access)
+5. [Relevant links](#relevant-links)
 
 ## Integration
 
@@ -52,6 +53,14 @@ The registration of the config file can normally be done within a ServiceProvide
 ```
 
 **NOTE:** For more information about naming conventions, see the [naming conventions](naming-conventions#permissions) article in this wiki.
+
+## Use permissions
+
+
+
+## Check for access
+
+Grab a user object in any possibility which suits your current context best. You can follow the sentinel docu step by step as written here to  [check permissions](https://cartalyst.com/manual/sentinel/2.0#permissions) and [check roles](https://cartalyst.com/manual/sentinel/2.0#roles).
 
 ## Relevant links
 
