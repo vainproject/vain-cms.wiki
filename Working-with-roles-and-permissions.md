@@ -32,9 +32,9 @@ return [
     |
     */
 
-    'user.show',
-    'user.edit',
-    'user.destroy',
+    'user.users.show',
+    'user.users.edit',
+    'user.users.destroy',
 
 ...
 ```
