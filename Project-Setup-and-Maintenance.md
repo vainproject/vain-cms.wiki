@@ -51,7 +51,7 @@ For more Information about Composer visit the [Composer Documentation](https://g
 
 ### Frontend
 
-Why using two dependency managers for the frontend? You can not really differentiate the two dependency managers in general. But for the Vain project you can think of them like the following.
+Why using two dependency managers for the frontend? NPM is commonly used for installing server or backend dependencies along with Node, while Bower is used for the client-side dependencies. You can not really differentiate the two dependency managers general nowadays, but for the Vain project you can think of them like the following.
 
 **NPM the Node Package Manger**
 
