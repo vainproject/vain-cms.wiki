@@ -102,6 +102,9 @@ Migrate from all modules.
 
 ### Seeding
 
+Seed the mandatory dependencies (default permissions and roles) with the following command:
+* `php artisan db:seed`
+
 Create new seed for the specified module.
 * `php artisan module:seed-make SEED MODULE`
 
