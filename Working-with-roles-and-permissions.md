@@ -10,9 +10,7 @@
 
 ## Integration
 
-The whole auth and security implementation is done with the help of `cartalyst/sentinel`. Instead of using the `Auth` Facade to interact with the current auth session instead use the `Sentinel` Facade. You can look up all it`s functionality in the Sentinel Docs in the [relevant links](#relevant-links) section of this article.
-
-On top of this Vain provides another ServiceProvider (`AuthServiceProvider`) inside the user module which registers a sentinel-friendly UserResolver (i.e. to use with a injected request instance `$request->user()`) and PasswordBroker (handling password reset logic with sentinel`s `Reminder` Facade), to make working with auth and security as convenient as possible.
+The whole auth and security implementation is done with the help of Laravel's authorization package. The persistence layer is written by ourselves. On top of this Vain provides another ServiceProvider (`AuthServiceProvider`) inside the user module which registers all stored roles and permissions for you, to make working with auth and security as convenient as possible.
 
 ## Providing own permissions
 
